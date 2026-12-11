@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a crash, sync failure, SSL error, or UI bug in Evernote Backup Tool
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. **Please do not paste license keys, passwords, OAuth tokens, or private note contents.**
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: "e.g. 3.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: backend
+    attributes:
+      label: Account Service
+      options:
+        - Evernote International
+        - Yinxiang (印象笔记)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: What happened during auth, sync, scheduled run, or export?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted Error Message / Log Snippet
+      description: Remove any email addresses, paths with usernames, or tokens before pasting.

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Billing, License Keys & Refunds
+    url: mailto:support@aluo.app
+    about: Never post license keys, receipts, or personal notes in public issues. Email support@aluo.app instead.
+  - name: Free Browser ENEX Tools
+    url: https://evernote-backup.aluo.app/tools/
+    about: Inspect, split, clean tags, or pre-check .enex files locally in your browser without installing anything.
+  - name: Open-Source CLI Issues (vzhd1701/evernote-backup)
+    url: https://github.com/vzhd1701/evernote-backup/issues
+    about: If you are using the open-source terminal CLI rather than the desktop GUI, report issues to the upstream CLI repository.

@@ -1,0 +1,36 @@
+name: Destination App Export Compatibility
+description: Report formatting, attachment, or import issues with Obsidian, Apple Notes, UpNote, Joplin, or HTML
+title: "[Export Compatibility]: "
+labels: ["compatibility"]
+body:
+  - type: dropdown
+    id: format
+    attributes:
+      label: Export Format Used
+      options:
+        - ENEX
+        - Markdown
+        - HTML (Basic / Searchable)
+    validations:
+      required: true
+  - type: dropdown
+    id: destination
+    attributes:
+      label: Destination App
+      options:
+        - Obsidian
+        - Apple Notes
+        - UpNote
+        - Joplin
+        - Notion
+        - Offline Browser (HTML)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What failed or rendered unexpectedly?
+      description: Include destination app version, OS version, and whether the issue occurred with images, PDFs, tables, tags, or internal links.
+    validations:
+      required: true

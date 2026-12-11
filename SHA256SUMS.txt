@@ -1,0 +1,3 @@
+269cbccc9f162422e646c44259daea7376d80ad459f6479bc3921b3e0f54eac9  Evernote-Backup-Tool-3.0.0-macOS-arm64.dmg
+336cfba0c931d34f4827677b6fafe5f369f7ee4137a32875ca329c967a23abb7  Evernote-Backup-Tool-3.0.0-macOS-x86_64.dmg
+57a5731fcf3dc0c5360ecacbf8a101e59f9736c213822bfe0f8a0bc150ec6e46  evernote-backup-gui-3.0.0.zip
