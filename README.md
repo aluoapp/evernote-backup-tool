@@ -51,6 +51,13 @@ Official installers can be downloaded from [evernote-backup.aluo.app/download/](
 | **macOS** | Intel (`x86_64`) | `.dmg` | [`Evernote-Backup-Tool-3.0.0-macOS-x86_64.dmg`](https://download.evernote-backup.aluo.app/download/Evernote-Backup-Tool-3.0.0-macOS-x86_64.dmg) | `336cfba0c931d34f4827677b6fafe5f369f7ee4137a32875ca329c967a23abb7` |
 | **Windows** | 64-bit (`x64`) | `.zip` (Portable) | [`evernote-backup-gui-3.0.0.zip`](https://download.evernote-backup.aluo.app/download/evernote-backup-gui-3.0.0.zip) | `57a5731fcf3dc0c5360ecacbf8a101e59f9736c213822bfe0f8a0bc150ec6e46` |
 
+### Install via Homebrew (macOS)
+
+```bash
+brew tap aluoapp/tap
+brew install --cask evernote-backup-tool
+```
+
 ### Verify SHA-256
 
 Compare your downloaded installer against [`SHA256SUMS.txt`](SHA256SUMS.txt) or the file attached to each [GitHub Release](https://github.com/aluoapp/evernote-backup-tool/releases/latest):
